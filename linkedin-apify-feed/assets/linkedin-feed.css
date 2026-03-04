@@ -1,0 +1,146 @@
+.laf-feed {
+  column-count: 3;
+  column-gap: 18px;
+  font-family: "Segoe UI", "Helvetica Neue", Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
+}
+
+.laf-item {
+  display: inline-block;
+  width: 100%;
+  margin: 0 0 18px;
+  break-inside: avoid;
+  -webkit-column-break-inside: avoid;
+  page-break-inside: avoid;
+  border: 1px solid #d0d7de;
+  border-radius: 14px;
+  padding: 14px 14px 12px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(17, 24, 39, 0.05);
+  box-sizing: border-box;
+}
+
+.laf-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.laf-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  object-fit: cover;
+  background: #e5e7eb;
+  border: 1px solid #d1d5db;
+  flex: 0 0 44px;
+}
+
+.laf-avatar-fallback {
+  display: inline-block;
+}
+
+.laf-author {
+  min-width: 0;
+  display: grid;
+  gap: 1px;
+}
+
+.laf-author-name {
+  font-size: 20px;
+  line-height: 1.2;
+  color: #111827;
+}
+
+.laf-author-info,
+.laf-author-time {
+  font-size: 13px;
+  color: #6b7280;
+  line-height: 1.25;
+}
+
+.laf-text {
+  margin-bottom: 10px;
+}
+
+.laf-text p {
+  margin: 0;
+  white-space: pre-wrap;
+  line-height: 1.45;
+  color: #111827;
+  font-size: 15px;
+}
+
+.laf-media {
+  margin: 0 -14px 10px;
+  overflow: hidden;
+}
+
+.laf-media-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2px;
+}
+
+.laf-media-grid > a {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.laf-thumb {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  background: #f3f4f6;
+}
+
+.laf-media:not(.laf-media-grid) .laf-thumb {
+  aspect-ratio: auto;
+}
+
+.laf-link-wrap {
+  margin: 8px 0 0;
+}
+
+.laf-link {
+  display: inline-block;
+  color: #0a66c2;
+  font-weight: 700;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.laf-link:hover,
+.laf-link:focus {
+  text-decoration: underline;
+}
+
+.laf-error {
+  border: 1px solid #ef4444;
+  background: #fef2f2;
+  color: #991b1b;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.laf-empty {
+  border: 1px dashed #d1d5db;
+  color: #6b7280;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+@media (max-width: 1024px) {
+  .laf-feed {
+    column-count: 2;
+  }
+}
+
+@media (max-width: 640px) {
+  .laf-feed {
+    column-count: 1;
+  }
+}
